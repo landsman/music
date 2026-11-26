@@ -21,8 +21,7 @@ concurrency:
 jobs:
   build:
     environment: github-pages
-    # Self-hosted runner on Raspberry Pi 5 — see .docs/_self-hosted-runner.md
-    runs-on: [self-hosted, pi5]
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
       - uses: denoland/setup-deno@v2
