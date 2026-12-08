@@ -45,6 +45,7 @@ jobs:
     name: "Sentry - Release"
     needs: supabase-deploy
     runs-on: ubuntu-latest
+    environment: production
     steps:
       - uses: actions/checkout@v7
       - name: Create + finalize release
